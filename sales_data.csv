@@ -1,0 +1,15 @@
+order_date,product_id,product,category,quantity,unit_price,discount
+2025-01-03,P001,Notebook,Stationery,3,50,0
+2025-01-08,P002,Pen,Stationery,10,10,0
+2025-01-15,P003,USB Drive,Electronics,2,450,50
+2025-02-02,P001,Notebook,Stationery,5,50,0
+2025-02-11,P004,Mouse,Electronics,4,300,0
+2025-02-20,P002,Pen,Stationery,12,10,0
+2025-03-04,P003,USB Drive,Electronics,3,450,0
+2025-03-12,P005,Water Bottle,Accessories,6,180,20
+2025-03-22,P004,Mouse,Electronics,2,300,0
+2025-04-01,P001,Notebook,Stationery,8,50,0
+2025-04-13,P005,Water Bottle,Accessories,4,180,0
+2025-04-19,P003,USB Drive,Electronics,1,450,0
+2025-02-20,P002,Pen,Stationery,12,10,0
+2025-03-30,P006,Headphones,Electronics,-2,900,100
